@@ -25,13 +25,13 @@ const FALLBACK_PORTFOLIO_DATA = {
     "utcTag": "UTC+0",
     "statusBadge": "Available for Projects & Roles",
     "avatarUrl": "static/public/my-image.jfif",
-    "cvUrl": "static/public/cv.pdf",
+    "cvUrl": "static/public/cv-v2.pdf",
     "shortBio": "Architecting high-performance asynchronous FastAPI backends, resilient SQLAlchemy databases, and reliable multi-agent AI systems governed by strict schemas.",
     "primaryActions": [
       {
         "id": "act-cv",
         "label": "View / Download CV",
-        "url": "static/public/cv.pdf",
+        "url": "static/public/cv-v2.pdf",
         "icon": "file-text",
         "style": "btn-primary",
         "external": true
@@ -72,8 +72,8 @@ const FALLBACK_PORTFOLIO_DATA = {
       "cvCard": {
         "title": "Verified Official Curriculum Vitae",
         "subtitle": "Full breakdown of backend engineering milestones, academic background, and technical projects.",
-        "viewUrl": "static/public/cv.pdf",
-        "downloadUrl": "static/public/cv.pdf",
+        "viewUrl": "static/public/cv-v2.pdf",
+        "downloadUrl": "static/public/cv-v2.pdf",
         "downloadFileName": "Basel_Skayker_CV.pdf"
       }
     },

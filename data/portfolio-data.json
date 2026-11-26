@@ -11,13 +11,13 @@
     "utcTag": "UTC+0",
     "statusBadge": "Available for Projects & Roles",
     "avatarUrl": "static/public/my-image.jfif",
-    "cvUrl": "static/public/cv.pdf",
+    "cvUrl": "static/public/cv-v2.pdf",
     "shortBio": "I am working on becoming a professional Python developer, designing high-performance asynchronous backends for FastAPI, flexible SQLAlchemy databases, and reliable multi-agent AI systems that adhere to strict protocols.",
     "primaryActions": [
       {
         "id": "act-cv",
         "label": "View / Download CV",
-        "url": "static/public/cv.pdf",
+        "url": "static/public/cv-v2.pdf",
         "icon": "file-text",
         "style": "btn-primary",
         "external": true,
@@ -102,8 +102,8 @@
       "cvCard": {
         "title": "Verified Official Curriculum Vitae",
         "subtitle": "Full breakdown of backend engineering milestones, academic background, and technical projects.",
-        "viewUrl": "static/public/cv.pdf",
-        "downloadUrl": "static/public/cv.pdf",
+        "viewUrl": "static/public/cv-v2.pdf",
+        "downloadUrl": "static/public/cv-v2.pdf",
         "downloadFileName": "Basel_Skayker_CV.pdf"
       }
     },

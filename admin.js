@@ -655,7 +655,7 @@ class StudioCMS {
         </div>
         <div class="form-group">
           <label>CV File URL</label>
-          <input type="text" id="cta-cv-url" value="${p.primaryActions?.[0]?.url || 'static/public/cv.pdf'}" />
+          <input type="text" id="cta-cv-url" value="${p.primaryActions?.[0]?.url || 'static/public/cv-v2.pdf'}" />
         </div>
         <div class="form-group">
           <label>WhatsApp CTA Label</label>
